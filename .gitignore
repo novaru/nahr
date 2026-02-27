@@ -1,1 +1,6 @@
 /target
+.env
+
+nahr.db
+nahr.db-shm
+nahr.db-wal
